@@ -1,0 +1,32 @@
+# Parameter file for Coupled Harmonic Oscillator System.
+# System consists of two masses each one attached to two springs and two immovable walls in a linear chain.
+
+# spring 1 is connected to first wall and mass 1.
+# spring 2 is connected between mass 1 and mass 2.
+# spring 3 is connected between mass 2 and the second wall.
+
+# Parameter Key:
+# mass_1 and mass_2 are the masses of the two masses in kg.
+# spring_constant_1, spring_constant_2 and spring_constant_3 are the spring constants of the 3 springs in N/m.
+# mass_1_step and mass_2_step is the amount of mass in kg that is added every time the mass is changed.
+# num_matrices is the number of systems simulated per run, because any coupled harmonic oscillator can be represented as a matrix.
+# iterations is the number of iterations performed by the gpu on every simulated system.
+
+# System parameters:
+
+# Masses:
+mass_1 = 1
+mass_2 = 10
+
+# Spring constants:
+spring_constant_1 = 1
+spring_constant_2 = 1
+spring_constant_3 = 1
+
+# Numerical simulation parameters:
+# Please note that num_matrices means the number of systems simulated per run
+# This is because any coupled harmonic oscillator can be represented as a matrix
+mass_1_step = 0.1
+mass_2_step = 0.1
+num_matrices = 1000
+iterations = 1000

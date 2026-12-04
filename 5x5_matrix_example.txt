@@ -1,0 +1,16 @@
+# Example file for a 5x5 matrix: five equal masses (m = 1 kg) in a line, joined by springs (k = 1 N/m),
+# with the two outer springs fixed to walls. It is the 5-mass version of the 2x2 coupled oscillator matrix.
+# Its eigenvalues are -4sin^2(j*pi/12) for j = 1 to 5, which is about -0.2679, -1, -2, -3 and -3.7321,
+# so it is a good check that the QU algorithm works on a matrix read in from a file.
+
+# Iterations
+
+iterations = 200
+
+# Matrix broken up into rows
+
+row_1 = -2,1,0,0,0
+row_2 = 1,-2,1,0,0
+row_3 = 0,1,-2,1,0
+row_4 = 0,0,1,-2,1
+row_5 = 0,0,0,1,-2

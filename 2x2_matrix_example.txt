@@ -1,0 +1,10 @@
+# Example file for a 2x2 matrix 
+
+# Iterations
+
+iterations = 200
+
+# Matrix broken up into rows
+
+row_1 = -1,2
+row_2 = 4,-3

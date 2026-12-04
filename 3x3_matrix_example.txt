@@ -1,0 +1,11 @@
+# Example file for a 3x3 matrix 
+
+# Iterations
+
+iterations = 200
+
+# Matrix broken up into rows
+
+row_1 = 1,2,-5
+row_2 = 6,3,-1
+row_3 = 0,-1,4
